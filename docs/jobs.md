@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-29 |
 
 ## Current Job Listings (30)
 
-_Generated: 2026-11-28T22:35:52.195Z_
+_Generated: 2026-11-29T15:01:15.484Z_
 
 ### chief accountant
 
