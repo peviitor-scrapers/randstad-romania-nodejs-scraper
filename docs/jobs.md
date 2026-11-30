@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (30)
+## Current Job Listings (32)
 
-_Generated: 2026-11-29T15:01:15.484Z_
+_Generated: 2026-11-30T18:18:10.139Z_
 
 ### chief accountant
 
@@ -37,6 +37,18 @@ _Generated: 2026-11-29T15:01:15.484Z_
 ### junior contabil - otopeni
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/](https://www.randstad.ro/locuri-de-munca/junior-contabil-otopeni_otopeni_5530/)
+- **Location:** Otopeni
+- **Status:** scraped
+
+### presator
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/](https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/)
+- **Location:** Otopeni
+- **Status:** scraped
+
+### operator logistica
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/](https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/)
 - **Location:** Otopeni
 - **Status:** scraped
 
