@@ -92,7 +92,8 @@ jobs:
           cp test-report.html docs/test-results/pre-scrape-unit.html || true
 
       - name: Pre-scrape — Integration Tests
-        continue-on-error: true
+        # 2026-12: a failing test now fails the run and opens the auto-heal issue (it was non-blocking since the 2026-09-24 demoanaf.ro incident).
+        continue-on-error: false
         run: |
           npm run test:integration
           LEGAL_NAME=$(jq -r '.legalName' config/company.json)
