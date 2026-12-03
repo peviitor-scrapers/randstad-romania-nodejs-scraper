@@ -43,12 +43,41 @@ jobs:
           4. Commit and push the fix.
           5. Close this issue — the next push will re-trigger the workflow."
 
+          # autoheal-dedupe-v1: one open issue per repo; later failures comment on it, a passing run closes it.
+          PREFIX="🤖 Auto-heal: ${{ github.repository }} workflow failed"
+          EXISTING=$(gh issue list --label auto-heal --state open --search "\"$PREFIX\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "Another run failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} ($(date -u +%FT%TZ), trigger: ${{ github.event_name }})."
+            echo "Commented on existing issue #${EXISTING}"
+            exit 0
+          fi
+
           gh issue create \
-            --title "🤖 Auto-heal: ${{ github.repository }} workflow failed $(date -u +%Y-%m-%d)" \
+            --title "$PREFIX $(date -u +%Y-%m-%d)" \
             --label "auto-heal" \
             --body "$BODY"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+
+  close-autoheal-issue:
+    # autoheal-dedupe-v1: a passing run on the branch (not a PR) closes the open auto-heal issue of this workflow.
+    runs-on: ubuntu-latest
+    if: ${{ !failure() && !cancelled() && github.event_name != 'pull_request' }}
+    needs: [ensure-company-core, Automation-Tests, validate-jobs]
+    permissions:
+      issues: write
+    steps:
+      - name: Close the auto-heal issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          PREFIX="🤖 Auto-heal: ${{ github.repository }} workflow failed"
+          for n in $(gh issue list --label auto-heal --state open --search "\"$PREFIX\" in:title" --json number --jq '.[].number'); do
+            gh issue comment "$n" --body "The workflow passes again: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Closing automatically; a new failure opens a new issue."
+            gh issue close "$n" --reason completed
+          done
 
   validate-jobs:
     runs-on: ubuntu-latest
