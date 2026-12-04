@@ -10,16 +10,82 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (38)
+## Current Job Listings (30)
 
-_Generated: 2026-12-03T06:11:27.064Z_
+_Generated: 2026-12-04T14:18:08.766Z_
+
+### area sales manager - oltenia
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/area-sales-manager-oltenia_craiova_5550/](https://www.randstad.ro/locuri-de-munca/area-sales-manager-oltenia_craiova_5550/)
+- **Location:** Craiova
+- **Status:** scraped
+
+### technical support with spanish
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/technical-support-with-spanish_bucuresti_5549/](https://www.randstad.ro/locuri-de-munca/technical-support-with-spanish_bucuresti_5549/)
+- **Location:** București
+- **Status:** scraped
+
+### technical customer service with english
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/technical-customer-service-with-english_bucuresti_5548/](https://www.randstad.ro/locuri-de-munca/technical-customer-service-with-english_bucuresti_5548/)
+- **Location:** București
+- **Status:** scraped
+
+### business development manager
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/business-development-manager_bucuresti_5543/](https://www.randstad.ro/locuri-de-munca/business-development-manager_bucuresti_5543/)
+- **Location:** București
+- **Status:** scraped
+
+### tcs admin & planner with french
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/tcs-admin-planner-with-french_bucuresti_5544/](https://www.randstad.ro/locuri-de-munca/tcs-admin-planner-with-french_bucuresti_5544/)
+- **Location:** București
+- **Status:** scraped
+
+### tcs admin with portuguese
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/tcs-admin-with-portuguese_bucuresti_5545/](https://www.randstad.ro/locuri-de-munca/tcs-admin-with-portuguese_bucuresti_5545/)
+- **Location:** București
+- **Status:** scraped
+
+### tehnician proiectant
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/tehnician-proiectant_bolintin-deal_5539/](https://www.randstad.ro/locuri-de-munca/tehnician-proiectant_bolintin-deal_5539/)
+- **Location:** Bolintin-Deal
+- **Status:** scraped
+
+### accounant & office admin
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
+- **Location:** Slatioara
+- **Status:** scraped
+
+### customer service specialist b2b
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/customer-service-specialist-b2b_bolintin-deal_5541/](https://www.randstad.ro/locuri-de-munca/customer-service-specialist-b2b_bolintin-deal_5541/)
+- **Location:** Bolintin-Deal
+- **Status:** scraped
 
 ### technical support with dutch
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/technical-support-with-dutch_bucuresti_5540/](https://www.randstad.ro/locuri-de-munca/technical-support-with-dutch_bucuresti_5540/)
 - **Location:** București
+- **Status:** scraped
+
+### coordonator intervenții – dispecer tehnic (divizia energie)
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/coordonator-interventii-dispecer-tehnic-divizia-energie_bucuresti_5535/](https://www.randstad.ro/locuri-de-munca/coordonator-interventii-dispecer-tehnic-divizia-energie_bucuresti_5535/)
+- **Location:** București
+- **Status:** scraped
+
+### front office & asdministrative assistant
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
+- **Location:** Bolintin-Deal
 - **Status:** scraped
 
 ### digital marketing intern
@@ -32,18 +98,6 @@ _Generated: 2026-12-03T06:11:27.064Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/channel-manager-romania_bucuresti_5537/](https://www.randstad.ro/locuri-de-munca/channel-manager-romania_bucuresti_5537/)
 - **Location:** București
-- **Status:** scraped
-
-### coordonator intervenții – dispecer tehnic (divizia energie)
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/coordonator-interventii-dispecer-tehnic-divizia-energie_bucuresti_5535/](https://www.randstad.ro/locuri-de-munca/coordonator-interventii-dispecer-tehnic-divizia-energie_bucuresti_5535/)
-- **Location:** București
-- **Status:** scraped
-
-### office assistant
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/office-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/office-assistant_bolintin-deal_5536/)
-- **Location:** Bolintin-Deal
 - **Status:** scraped
 
 ### marketing manager
@@ -100,12 +154,6 @@ _Generated: 2026-12-03T06:11:27.064Z_
 - **Location:** Prejmer
 - **Status:** scraped
 
-### key account manager -fmcg
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/key-account-manager-fmcg_bucuresti_5524/](https://www.randstad.ro/locuri-de-munca/key-account-manager-fmcg_bucuresti_5524/)
-- **Location:** București
-- **Status:** scraped
-
 ### key account representative
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/key-account-representative_bucuresti_5523/](https://www.randstad.ro/locuri-de-munca/key-account-representative_bucuresti_5523/)
@@ -136,12 +184,6 @@ _Generated: 2026-12-03T06:11:27.064Z_
 - **Location:** Deva
 - **Status:** scraped
 
-### technical customer service with french
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/technical-customer-service-with-french_bucuresti_5517/](https://www.randstad.ro/locuri-de-munca/technical-customer-service-with-french_bucuresti_5517/)
-- **Location:** București
-- **Status:** scraped
-
 ### controlor calitate
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/](https://www.randstad.ro/locuri-de-munca/controlor-calitate_ploiesti_5516/)
@@ -152,94 +194,4 @@ _Generated: 2026-12-03T06:11:27.064Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/underwriter_bucuresti_5515/](https://www.randstad.ro/locuri-de-munca/underwriter_bucuresti_5515/)
 - **Location:** București
-- **Status:** scraped
-
-### sales representative (sanitare) - transilvania
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/sales-representative-sanitare-transilvania_cluj-napoca_5507/](https://www.randstad.ro/locuri-de-munca/sales-representative-sanitare-transilvania_cluj-napoca_5507/)
-- **Location:** Cluj-Napoca
-- **Status:** scraped
-
-### sales representative (sanitare) -bucuresti
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/sales-representative-sanitare-bucuresti_bucuresti_5508/](https://www.randstad.ro/locuri-de-munca/sales-representative-sanitare-bucuresti_bucuresti_5508/)
-- **Location:** București
-- **Status:** scraped
-
-### instalator
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/instalator_cernica_5506/](https://www.randstad.ro/locuri-de-munca/instalator_cernica_5506/)
-- **Location:** Cernica
-- **Status:** scraped
-
-### electromecanic in fabrica
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/electromecanic-in-fabrica_ploiesti_5502/](https://www.randstad.ro/locuri-de-munca/electromecanic-in-fabrica_ploiesti_5502/)
-- **Location:** Ploiești
-- **Status:** scraped
-
-### lucrător producție (ambalare carne). hilton foods, olanda
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-productie-ambalare-carne-hilton-foods-olanda_zaandam_5501/](https://www.randstad.ro/locuri-de-munca/lucrator-productie-ambalare-carne-hilton-foods-olanda_zaandam_5501/)
-- **Location:** Zaandam
-- **Status:** scraped
-
-### lucrator in bucatarie cu experienta
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-in-bucatarie-cu-experienta_bucuresti_5500/](https://www.randstad.ro/locuri-de-munca/lucrator-in-bucatarie-cu-experienta_bucuresti_5500/)
-- **Location:** București
-- **Status:** scraped
-
-### ajutor montator tubulatură hvac. franța
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/ajutor-montator-tubulatura-hvac-franta_lile-saint-denis_5497/](https://www.randstad.ro/locuri-de-munca/ajutor-montator-tubulatura-hvac-franta_lile-saint-denis_5497/)
-- **Location:** Lile-Saint-Denis
-- **Status:** scraped
-
-### digital marketing intern
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5514/](https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5514/)
-- **Location:** București
-- **Status:** scraped
-
-### rebates controller with english
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/rebates-controller-with-english_bucuresti_5512/](https://www.randstad.ro/locuri-de-munca/rebates-controller-with-english_bucuresti_5512/)
-- **Location:** București
-- **Status:** scraped
-
-### hr manager
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/hr-manager_pitesti_5509/](https://www.randstad.ro/locuri-de-munca/hr-manager_pitesti_5509/)
-- **Location:** Pitești
-- **Status:** scraped
-
-### customer service specialist b2b
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/customer-service-specialist-b2b_bolintin-deal_5504/](https://www.randstad.ro/locuri-de-munca/customer-service-specialist-b2b_bolintin-deal_5504/)
-- **Location:** Bolintin-Deal
-- **Status:** scraped
-
-### tehnician proiectant
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/tehnician-proiectant_bolintin-deal_5503/](https://www.randstad.ro/locuri-de-munca/tehnician-proiectant_bolintin-deal_5503/)
-- **Location:** Bolintin-Deal
-- **Status:** scraped
-
-### area sales manager - oltenia
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/area-sales-manager-oltenia_craiova_5498/](https://www.randstad.ro/locuri-de-munca/area-sales-manager-oltenia_craiova_5498/)
-- **Location:** Craiova
-- **Status:** scraped
-
-### montator tubulatură hvac. franța
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/montator-tubulatura-hvac-franta_lile-saint-denis_5496/](https://www.randstad.ro/locuri-de-munca/montator-tubulatura-hvac-franta_lile-saint-denis_5496/)
-- **Location:** Lile-Saint-Denis
-- **Status:** scraped
-
-### hr business partner
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/hr-business-partner_leu_5495/](https://www.randstad.ro/locuri-de-munca/hr-business-partner_leu_5495/)
-- **Location:** Leu
 - **Status:** scraped
