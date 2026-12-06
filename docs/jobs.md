@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (30)
 
-_Generated: 2026-12-05T15:11:39.255Z_
+_Generated: 2026-12-06T15:12:52.166Z_
 
 ### area sales manager - oltenia
 
