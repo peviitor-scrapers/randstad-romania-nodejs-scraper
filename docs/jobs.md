@@ -10,11 +10,47 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (36)
+## Current Job Listings (37)
 
-_Generated: 2026-12-07T18:23:45.183Z_
+_Generated: 2026-12-08T17:37:56.044Z_
+
+### ajutor tipograf
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/ajutor-tipograf_ploiesti_5561/](https://www.randstad.ro/locuri-de-munca/ajutor-tipograf_ploiesti_5561/)
+- **Location:** Ploiești
+- **Status:** scraped
+
+### tipograf
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/tipograf_ploiesti_5560/](https://www.randstad.ro/locuri-de-munca/tipograf_ploiesti_5560/)
+- **Location:** Ploiești
+- **Status:** scraped
+
+### operator masini automate
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/operator-masini-automate_ploiesti_5559/](https://www.randstad.ro/locuri-de-munca/operator-masini-automate_ploiesti_5559/)
+- **Location:** Ploiești
+- **Status:** scraped
+
+### supply chain specialist
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/supply-chain-specialist_bucuresti_5558/](https://www.randstad.ro/locuri-de-munca/supply-chain-specialist_bucuresti_5558/)
+- **Location:** București
+- **Status:** scraped
+
+### sef de schimb
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/sef-de-schimb_bolintin-deal_5556/](https://www.randstad.ro/locuri-de-munca/sef-de-schimb_bolintin-deal_5556/)
+- **Location:** Bolintin-Deal
+- **Status:** scraped
+
+### media reconciliation with german
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/](https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/)
+- **Location:** București
+- **Status:** scraped
 
 ### record to report (rtr) with german
 
@@ -25,12 +61,6 @@ _Generated: 2026-12-07T18:23:45.183Z_
 ### accounts payable with german
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounts-payable-with-german_bucuresti_5552/](https://www.randstad.ro/locuri-de-munca/accounts-payable-with-german_bucuresti_5552/)
-- **Location:** București
-- **Status:** scraped
-
-### media reconciliation with german
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/](https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/)
 - **Location:** București
 - **Status:** scraped
 
@@ -142,15 +172,15 @@ _Generated: 2026-12-07T18:23:45.183Z_
 - **Location:** Otopeni
 - **Status:** scraped
 
-### operator logistica
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/](https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/)
-- **Location:** Otopeni
-- **Status:** scraped
-
 ### presator
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/](https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/)
+- **Location:** Otopeni
+- **Status:** scraped
+
+### operator logistica
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/](https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/)
 - **Location:** Otopeni
 - **Status:** scraped
 
@@ -196,34 +226,10 @@ _Generated: 2026-12-07T18:23:45.183Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### area sales manager - oltenia
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/area-sales-manager-oltenia_craiova_5550/](https://www.randstad.ro/locuri-de-munca/area-sales-manager-oltenia_craiova_5550/)
-- **Location:** Craiova
-- **Status:** scraped
-
-### front office &amp; asdministrative assistant
+### front office &amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
-- **Status:** scraped
-
-### digital marketing intern
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5534/](https://www.randstad.ro/locuri-de-munca/digital-marketing-intern_bucuresti_5534/)
-- **Location:** București
-- **Status:** scraped
-
-### channel manager - romania
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/channel-manager-romania_bucuresti_5537/](https://www.randstad.ro/locuri-de-munca/channel-manager-romania_bucuresti_5537/)
-- **Location:** București
-- **Status:** scraped
-
-### operator de introducere si validare date
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/operator-de-introducere-si-validare-date_prejmer_5526/](https://www.randstad.ro/locuri-de-munca/operator-de-introducere-si-validare-date_prejmer_5526/)
-- **Location:** Prejmer
 - **Status:** scraped
 
 ### underwriter
