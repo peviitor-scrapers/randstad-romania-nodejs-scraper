@@ -10,11 +10,17 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (37)
+## Current Job Listings (39)
 
-_Generated: 2026-12-08T17:37:56.044Z_
+_Generated: 2026-12-09T19:56:34.204Z_
+
+### game presenter
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/game-presenter_bucuresti_5562/](https://www.randstad.ro/locuri-de-munca/game-presenter_bucuresti_5562/)
+- **Location:** București
+- **Status:** scraped
 
 ### ajutor tipograf
 
@@ -46,6 +52,12 @@ _Generated: 2026-12-08T17:37:56.044Z_
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
+### lucrător în depozit de colete. dpd olanda
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/](https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/)
+- **Location:** Veenendaal
+- **Status:** scraped
+
 ### media reconciliation with german
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/](https://www.randstad.ro/locuri-de-munca/media-reconciliation-with-german_bucuresti_5555/)
@@ -62,12 +74,6 @@ _Generated: 2026-12-08T17:37:56.044Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounts-payable-with-german_bucuresti_5552/](https://www.randstad.ro/locuri-de-munca/accounts-payable-with-german_bucuresti_5552/)
 - **Location:** București
-- **Status:** scraped
-
-### lucrător în depozit de colete. dpd olanda
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/](https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/)
-- **Location:** Veenendaal
 - **Status:** scraped
 
 ### hr specialist - payroll & admin
@@ -112,9 +118,9 @@ _Generated: 2026-12-08T17:37:56.044Z_
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
-### accounant & office admin
+### accountant & office admin
 
-- **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
+- **URL:** [https://www.randstad.ro/locuri-de-munca/accountant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accountant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
 - **Status:** scraped
 
@@ -172,15 +178,15 @@ _Generated: 2026-12-08T17:37:56.044Z_
 - **Location:** Otopeni
 - **Status:** scraped
 
-### presator
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/](https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/)
-- **Location:** Otopeni
-- **Status:** scraped
-
 ### operator logistica
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/](https://www.randstad.ro/locuri-de-munca/operator-logistica_otopeni_5528/)
+- **Location:** Otopeni
+- **Status:** scraped
+
+### presator
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/](https://www.randstad.ro/locuri-de-munca/presator_otopeni_5529/)
 - **Location:** Otopeni
 - **Status:** scraped
 
@@ -188,6 +194,12 @@ _Generated: 2026-12-08T17:37:56.044Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/mecanic-trotinete-electrice_bucuresti_5527/](https://www.randstad.ro/locuri-de-munca/mecanic-trotinete-electrice_bucuresti_5527/)
 - **Location:** București
+- **Status:** scraped
+
+### accounant &amp; office admin
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
+- **Location:** Slatioara
 - **Status:** scraped
 
 ### key account representative
@@ -226,7 +238,7 @@ _Generated: 2026-12-08T17:37:56.044Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp; asdministrative assistant
+### front office &amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
