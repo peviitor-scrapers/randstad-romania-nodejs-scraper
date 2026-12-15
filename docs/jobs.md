@@ -10,11 +10,29 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
-## Current Job Listings (42)
+## Current Job Listings (45)
 
-_Generated: 2026-12-13T20:52:51.070Z_
+_Generated: 2026-12-15T00:27:53.482Z_
+
+### adriana luca
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/adriana-luca_cluj-napoca_5568/](https://www.randstad.ro/locuri-de-munca/adriana-luca_cluj-napoca_5568/)
+- **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### e-commerce specialist
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/e-commerce-specialist_bucuresti_5567/](https://www.randstad.ro/locuri-de-munca/e-commerce-specialist_bucuresti_5567/)
+- **Location:** București
+- **Status:** scraped
+
+### tcs admin & planner with french
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/tcs-admin-planner-with-french_bucuresti_5566/](https://www.randstad.ro/locuri-de-munca/tcs-admin-planner-with-french_bucuresti_5566/)
+- **Location:** București
+- **Status:** scraped
 
 ### mecanic întreținere și reparații
 
@@ -214,7 +232,7 @@ _Generated: 2026-12-13T20:52:51.070Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -256,7 +274,7 @@ _Generated: 2026-12-13T20:52:51.070Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
