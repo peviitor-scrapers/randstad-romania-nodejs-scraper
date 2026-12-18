@@ -10,11 +10,29 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (45)
+## Current Job Listings (48)
 
-_Generated: 2026-12-17T12:20:21.361Z_
+_Generated: 2026-12-18T11:57:49.814Z_
+
+### reprezentant vanzari - zona moldovei
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/reprezentant-vanzari-zona-moldovei_iasi_5570/](https://www.randstad.ro/locuri-de-munca/reprezentant-vanzari-zona-moldovei_iasi_5570/)
+- **Location:** Iași
+- **Status:** scraped
+
+### rebates controller with english
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/rebates-controller-with-english_bucuresti_5572/](https://www.randstad.ro/locuri-de-munca/rebates-controller-with-english_bucuresti_5572/)
+- **Location:** București
+- **Status:** scraped
+
+### reprezentant vanzari - zona de sud-est
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/reprezentant-vanzari-zona-de-sud-est_bucuresti_5571/](https://www.randstad.ro/locuri-de-munca/reprezentant-vanzari-zona-de-sud-est_bucuresti_5571/)
+- **Location:** București
+- **Status:** scraped
 
 ### adriana luca
 
@@ -86,12 +104,6 @@ _Generated: 2026-12-17T12:20:21.361Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/sef-de-schimb_bolintin-deal_5556/](https://www.randstad.ro/locuri-de-munca/sef-de-schimb_bolintin-deal_5556/)
 - **Location:** Bolintin-Deal
-- **Status:** scraped
-
-### lucrător în depozit de colete. dpd olanda
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/](https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/)
-- **Location:** Veenendaal
 - **Status:** scraped
 
 ### record to report (rtr) with german
@@ -184,6 +196,12 @@ _Generated: 2026-12-17T12:20:21.361Z_
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
+### lucrător în depozit de colete. dpd olanda
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/](https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/)
+- **Location:** Veenendaal
+- **Status:** scraped
+
 ### marketing manager
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/marketing-manager_bucuresti_5519/](https://www.randstad.ro/locuri-de-munca/marketing-manager_bucuresti_5519/)
@@ -232,7 +250,7 @@ _Generated: 2026-12-17T12:20:21.361Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -274,7 +292,7 @@ _Generated: 2026-12-17T12:20:21.361Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
