@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (48)
+## Current Job Listings (47)
 
-_Generated: 2026-12-18T11:57:49.814Z_
+_Generated: 2026-12-19T11:28:45.785Z_
 
 ### reprezentant vanzari - zona moldovei
 
@@ -196,12 +196,6 @@ _Generated: 2026-12-18T11:57:49.814Z_
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
-### lucrător în depozit de colete. dpd olanda
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/](https://www.randstad.ro/locuri-de-munca/lucrator-in-depozit-de-colete-dpd-olanda_veenendaal_5554/)
-- **Location:** Veenendaal
-- **Status:** scraped
-
 ### marketing manager
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/marketing-manager_bucuresti_5519/](https://www.randstad.ro/locuri-de-munca/marketing-manager_bucuresti_5519/)
@@ -250,7 +244,7 @@ _Generated: 2026-12-18T11:57:49.814Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -292,7 +286,7 @@ _Generated: 2026-12-18T11:57:49.814Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
