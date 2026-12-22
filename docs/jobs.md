@@ -10,11 +10,17 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
-## Current Job Listings (47)
+## Current Job Listings (48)
 
-_Generated: 2026-12-21T14:10:52.634Z_
+_Generated: 2026-12-22T13:27:41.773Z_
+
+### inginer ofertare instalații
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/inginer-ofertare-instalatii_bucuresti_5584/](https://www.randstad.ro/locuri-de-munca/inginer-ofertare-instalatii_bucuresti_5584/)
+- **Location:** București
+- **Status:** scraped
 
 ### reprezentant vanzari - zona moldovei
 
@@ -190,7 +196,7 @@ _Generated: 2026-12-21T14:10:52.634Z_
 - **Location:** București
 - **Status:** scraped
 
-### front office & administrative assistant
+### front office &amp; administrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-administrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-administrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
@@ -244,7 +250,7 @@ _Generated: 2026-12-21T14:10:52.634Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -286,7 +292,7 @@ _Generated: 2026-12-21T14:10:52.634Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
