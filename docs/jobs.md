@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (48)
+## Current Job Listings (46)
 
-_Generated: 2026-12-22T13:27:41.773Z_
+_Generated: 2026-12-23T13:03:51.916Z_
 
 ### inginer ofertare instalații
 
@@ -196,7 +196,7 @@ _Generated: 2026-12-22T13:27:41.773Z_
 - **Location:** București
 - **Status:** scraped
 
-### front office &amp; administrative assistant
+### front office &amp;amp; administrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-administrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-administrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
@@ -218,12 +218,6 @@ _Generated: 2026-12-22T13:27:41.773Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/proiect-tehnic-in-italia-specialisti-productie-hvac-italia_padova_5532/](https://www.randstad.ro/locuri-de-munca/proiect-tehnic-in-italia-specialisti-productie-hvac-italia_padova_5532/)
 - **Location:** Padova
-- **Status:** scraped
-
-### tehnician electromecanic și automatizări
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/tehnician-electromecanic-si-automatizari_catelu_5531/](https://www.randstad.ro/locuri-de-munca/tehnician-electromecanic-si-automatizari_catelu_5531/)
-- **Location:** Catelu
 - **Status:** scraped
 
 ### junior contabil - otopeni
@@ -250,7 +244,7 @@ _Generated: 2026-12-22T13:27:41.773Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -266,12 +260,6 @@ _Generated: 2026-12-22T13:27:41.773Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/inginer-ofertare-proiecte-fotovoltaice_voluntari_5522/](https://www.randstad.ro/locuri-de-munca/inginer-ofertare-proiecte-fotovoltaice_voluntari_5522/)
 - **Location:** Voluntari
-- **Status:** scraped
-
-### inginer ofertare instalații
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/inginer-ofertare-instalatii_bucuresti_5521/](https://www.randstad.ro/locuri-de-munca/inginer-ofertare-instalatii_bucuresti_5521/)
-- **Location:** București
 - **Status:** scraped
 
 ### mecanic auto bucuresti
@@ -292,7 +280,7 @@ _Generated: 2026-12-22T13:27:41.773Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
