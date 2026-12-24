@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (46)
 
-_Generated: 2026-12-23T13:03:51.916Z_
+_Generated: 2026-12-24T13:12:48.536Z_
 
 ### inginer ofertare instalații
 
@@ -56,12 +56,6 @@ _Generated: 2026-12-23T13:03:51.916Z_
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/tcs-admin-planner-with-french_bucuresti_5566/](https://www.randstad.ro/locuri-de-munca/tcs-admin-planner-with-french_bucuresti_5566/)
 - **Location:** București
-- **Status:** scraped
-
-### mecanic întreținere și reparații
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/mecanic-intretinere-si-reparatii_bolintin-deal_5565/](https://www.randstad.ro/locuri-de-munca/mecanic-intretinere-si-reparatii_bolintin-deal_5565/)
-- **Location:** Bolintin-Deal
 - **Status:** scraped
 
 ### electrician - bolintin deal
@@ -196,9 +190,15 @@ _Generated: 2026-12-23T13:03:51.916Z_
 - **Location:** București
 - **Status:** scraped
 
-### front office &amp;amp; administrative assistant
+### front office & administrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-administrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-administrative-assistant_bolintin-deal_5536/)
+- **Location:** Bolintin-Deal
+- **Status:** scraped
+
+### mecanic întreținere și reparații
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/mecanic-intretinere-si-reparatii_bolintin-deal_5565/](https://www.randstad.ro/locuri-de-munca/mecanic-intretinere-si-reparatii_bolintin-deal_5565/)
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
@@ -244,7 +244,7 @@ _Generated: 2026-12-23T13:03:51.916Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -280,7 +280,7 @@ _Generated: 2026-12-23T13:03:51.916Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
