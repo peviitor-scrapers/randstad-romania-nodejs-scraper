@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-24 |
+| Last Scraped | 2026-12-25 |
 
-## Current Job Listings (46)
+## Current Job Listings (45)
 
-_Generated: 2026-12-24T13:12:48.536Z_
+_Generated: 2026-12-25T13:00:53.210Z_
 
 ### inginer ofertare instalații
 
@@ -196,12 +196,6 @@ _Generated: 2026-12-24T13:12:48.536Z_
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
-### mecanic întreținere și reparații
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/mecanic-intretinere-si-reparatii_bolintin-deal_5565/](https://www.randstad.ro/locuri-de-munca/mecanic-intretinere-si-reparatii_bolintin-deal_5565/)
-- **Location:** Bolintin-Deal
-- **Status:** scraped
-
 ### marketing manager
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/marketing-manager_bucuresti_5519/](https://www.randstad.ro/locuri-de-munca/marketing-manager_bucuresti_5519/)
@@ -244,7 +238,7 @@ _Generated: 2026-12-24T13:12:48.536Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -280,7 +274,7 @@ _Generated: 2026-12-24T13:12:48.536Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
