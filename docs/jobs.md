@@ -10,11 +10,11 @@
 | Location | București |
 | Website | [https://www.randstad.ro](https://www.randstad.ro) |
 | Careers | [https://www.randstad.ro/jobs/](https://www.randstad.ro/jobs/) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
 ## Current Job Listings (45)
 
-_Generated: 2026-12-31T13:52:24.485Z_
+_Generated: 2027-01-01T14:29:58.116Z_
 
 ### inginer ofertare instalații
 
@@ -106,15 +106,15 @@ _Generated: 2026-12-31T13:52:24.485Z_
 - **Location:** Bolintin-Deal
 - **Status:** scraped
 
-### record to report (rtr) with german
-
-- **URL:** [https://www.randstad.ro/locuri-de-munca/record-to-report-rtr-with-german_bucuresti_5553/](https://www.randstad.ro/locuri-de-munca/record-to-report-rtr-with-german_bucuresti_5553/)
-- **Location:** București
-- **Status:** scraped
-
 ### accounts payable with german
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounts-payable-with-german_bucuresti_5552/](https://www.randstad.ro/locuri-de-munca/accounts-payable-with-german_bucuresti_5552/)
+- **Location:** București
+- **Status:** scraped
+
+### record to report (rtr) with german
+
+- **URL:** [https://www.randstad.ro/locuri-de-munca/record-to-report-rtr-with-german_bucuresti_5553/](https://www.randstad.ro/locuri-de-munca/record-to-report-rtr-with-german_bucuresti_5553/)
 - **Location:** București
 - **Status:** scraped
 
@@ -238,7 +238,7 @@ _Generated: 2026-12-31T13:52:24.485Z_
 - **Location:** București
 - **Status:** scraped
 
-### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
+### accounant &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; office admin
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/](https://www.randstad.ro/locuri-de-munca/accounant-office-admin_slatioara_5542/)
 - **Location:** Slatioara
@@ -274,7 +274,7 @@ _Generated: 2026-12-31T13:52:24.485Z_
 - **Location:** Ploiești
 - **Status:** scraped
 
-### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
+### front office &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; asdministrative assistant
 
 - **URL:** [https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/](https://www.randstad.ro/locuri-de-munca/front-office-asdministrative-assistant_bolintin-deal_5536/)
 - **Location:** Bolintin-Deal
